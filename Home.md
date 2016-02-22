@@ -79,10 +79,36 @@ When using lightmanager with -c the following cmd are available:
 												 to 16 (max)
 												 for percentage dim use 0% (off) to
 												 100% (max)
-		IT code addr cmd    Send an InterTechno command where
-							code  InterTechno housecode (A-P)
-							addr  InterTechno channel (1-16)
-							cmd   Command ON|OFF|TOGGLE
+		IT code addr learn cmd    Send an InterTechno command where
+							code InterTechno housecode (A-P)
+							addr InterTechno channel (1-16)
+							learn one of the following commands:
+								LEARN       for InterTechno code learning devices	
+								DIP         for InterTechno standard devices with DIP-switches
+							cmd  one of the following command
+								ON|UP|OPEN     Switches ON or open a jalousie
+								OFF|DOWN|CLOSE Switches OFF or close a jalousie
+								+|BRIGHT       regulate dimmer one step up
+								+|DARK         regulate dimmer one step down
+								<dim>          is an absolute or percentage dim value:
+									for absolute dim use 0 (min=off)
+									to 248 (max)
+									for percentage dim use 0% (off) to
+									100% (max) in steps of 6,25%
+
+		IKEA code addr cmd	Send an IKEA Koppla command where
+							code IKEA Koppla systemcode (1-16)
+							addr IKEA Koppla channel (1-10)
+							cmd  one of the following commands
+								ON|UP           Switches ON = dimming level 100%
+								OFF|DOWN        Switches OFF = dimming level 0%
+								+|BRIGHT        regulate dimmer one step up
+								+|DARK          regulate dimmer one step down
+								<dim>           is a percentage dim value:
+									for percentage dim use 0% (min/off) to
+									90% (max/on) in steps of 10%
+									+|FAST|INSTANT  regulate dimmer for fast dimming mode
+									+|SLOW|GRADUAL  regulate dimmer for slow dimming mode
 		UNIROLL addr cmd  Send an Uniroll command where
 							adr  Uniroll jalousie number (1-100)
 							cmd  Command UP|+|DOWN|-|STOP
