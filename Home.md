@@ -18,6 +18,7 @@ The program supports the following features:
 * FS20 commands
 * Uniroll commands
 * InterTechno commands
+* IKEA commands
 * Trigger scenes
 * Reading temperature sensor
 * Reading device clock
