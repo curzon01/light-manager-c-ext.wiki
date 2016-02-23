@@ -18,7 +18,7 @@ The program supports the following features:
 * FS20 commands
 * Uniroll commands
 * InterTechno commands
-* IKEA commands
+* IKEA Koppla commands
 * Trigger scenes
 * Reading temperature sensor
 * Reading device clock
@@ -81,12 +81,12 @@ When using lightmanager with -c the following cmd are available:
 												 for percentage dim use 0% (off) to
 												 100% (max)
 		IT code addr learn cmd    Send an InterTechno command where
-							code InterTechno housecode (A-P)
-							addr InterTechno channel (1-16)
-							learn one of the following commands:
+							code   InterTechno housecode (A-P)
+							addr   InterTechno channel (1-16)
+							learn  one of the following commands:
 								LEARN       for InterTechno code learning devices	
 								DIP         for InterTechno standard devices with DIP-switches
-							cmd  one of the following command
+							cmd    one of the following command
 								ON|UP|OPEN     Switches ON or open a jalousie
 								OFF|DOWN|CLOSE Switches OFF or close a jalousie
 								+|BRIGHT       regulate dimmer one step up
