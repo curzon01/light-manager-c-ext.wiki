@@ -29,7 +29,13 @@ The program supports the following features:
 * http get requests
 
 
-## Compiling
+## Create binary
+### Prerequisite
+You need to install lubusb 1.0.0:
+`sudo apt install libusb-1.0-0-dev`
+
+### Compiling
+
 * Option 1: Use make with the given Makefile
 * Option 2: gcc lightmanager.c -lusb-1.0 -olightmanager
 
